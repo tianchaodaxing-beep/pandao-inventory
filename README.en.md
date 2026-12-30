@@ -8,6 +8,15 @@ Runs locally in your browser. No account or paid API is required. Demo data is f
 
 [Open online](https://tianchaodaxing-beep.github.io/pandao-inventory/?lang=en) · [Download](https://github.com/tianchaodaxing-beep/pandao-inventory/releases/latest) · [All projects](https://github.com/tianchaodaxing-beep/pandao-open-tools)
 
+
+## What's new in 1.1.0
+
+- Fixes the blind spot where incoming stock hid a stockout: when available stock is 0, or available days fall below the lead time, the tool now reports “Out of stock now” or “Critically low” instead of “Sufficient stock”.
+- Adds a stockout date, suggested carton quantity (rounded by pack size) and one-click copy of the purchase order list.
+- Adds three cross-market presets (Korea seller, China cross-border, overseas team) with one-step undo; batch results are sorted by risk and can be filtered by risk.
+- Upgrades the interface to the bright porcelain flagship style: warm porcelain background, white soft-shadow cards, frosted left navigation, royal blue interactions, a 3D panda companion and a live status badge.
+- The “Demo data” badge hides automatically after any edit or import; printing produces a white A4 replenishment sheet; everything runs offline with zero external requests.
+
 ## Getting started
 
 Download and extract the ZIP, then open `index.html`. On Windows you can double-click `Start-tool.cmd`. Keep the entire extracted folder together. Click **English** in the header; use the same button to return to Chinese. Language selection preserves current inputs. Use `?lang=en` for a direct English page.
